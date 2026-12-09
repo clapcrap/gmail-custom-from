@@ -1,0 +1,8 @@
+{
+  "appName": {
+    "message": "独自ドメイン送信 for Gmail"
+  },
+  "appDescription": {
+    "message": "Gmailの作成画面から、レンタルサーバーのSMTP経由で独自ドメインアドレスを送信元にして送信します。"
+  }
+}

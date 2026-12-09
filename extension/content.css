@@ -1,0 +1,185 @@
+/* Gmail Custom From: injected UI (dark). Gmail itself is not restyled. */
+
+.gcf-bar {
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  gap: 6px;
+  margin: 6px 8px;
+  padding: 4px 6px;
+  background: #202124;
+  border: 1px solid #3c4043;
+  border-radius: 8px;
+  font-family: "Segoe UI", "Hiragino Kaku Gothic ProN", Meiryo, sans-serif;
+}
+
+.gcf-profile-select {
+  max-width: 280px;
+  flex: 1 1 auto;
+  background: #303134;
+  color: #e8eaed;
+  border: 1px solid #5f6368;
+  border-radius: 12px;
+  padding: 4px 8px;
+  font-size: 12px;
+  outline: none;
+}
+
+.gcf-send-btn {
+  background: #8ab4f8;
+  color: #202124;
+  border: none;
+  border-radius: 14px;
+  padding: 5px 12px;
+  font-size: 12px;
+  font-weight: 600;
+  cursor: pointer;
+  white-space: nowrap;
+}
+
+.gcf-send-btn:hover { background: #aecbfa; }
+.gcf-send-btn:disabled { background: #5f6368; color: #bdc1c6; cursor: default; }
+
+.gcf-overlay {
+  position: fixed;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.55);
+  z-index: 2147483000;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-family: "Segoe UI", "Hiragino Kaku Gothic ProN", Meiryo, sans-serif;
+}
+
+.gcf-modal {
+  width: min(560px, 92vw);
+  max-height: 88vh;
+  overflow-y: auto;
+  background: #202124;
+  color: #e8eaed;
+  border: 1px solid #3c4043;
+  border-radius: 12px;
+  padding: 20px 22px;
+  box-shadow: 0 12px 40px rgba(0, 0, 0, 0.6);
+  font-size: 13px;
+}
+
+.gcf-modal h2 {
+  margin: 0 0 14px;
+  font-size: 16px;
+  font-weight: 600;
+  color: #e8eaed;
+}
+
+.gcf-field { margin-bottom: 10px; }
+
+.gcf-field label {
+  display: block;
+  margin-bottom: 4px;
+  color: #9aa0a6;
+  font-size: 12px;
+}
+
+.gcf-field input[type="text"],
+.gcf-field select {
+  width: 100%;
+  box-sizing: border-box;
+  background: #303134;
+  color: #e8eaed;
+  border: 1px solid #5f6368;
+  border-radius: 6px;
+  padding: 7px 9px;
+  font-size: 13px;
+  outline: none;
+}
+
+.gcf-field input:focus,
+.gcf-field select:focus { border-color: #8ab4f8; }
+
+.gcf-body-preview {
+  background: #17181a;
+  border: 1px solid #3c4043;
+  border-radius: 6px;
+  padding: 8px 10px;
+  max-height: 140px;
+  overflow-y: auto;
+  white-space: pre-wrap;
+  word-break: break-word;
+  color: #bdc1c6;
+}
+
+.gcf-warn {
+  background: #3a2f14;
+  border: 1px solid #8a6d1f;
+  color: #fdd663;
+  border-radius: 6px;
+  padding: 8px 10px;
+  margin-bottom: 10px;
+}
+
+.gcf-error {
+  background: #3c1a1a;
+  border: 1px solid #a50e0e;
+  color: #f28b82;
+  border-radius: 6px;
+  padding: 8px 10px;
+  margin-bottom: 10px;
+  white-space: pre-wrap;
+  word-break: break-word;
+}
+
+.gcf-radio-row {
+  display: flex;
+  gap: 18px;
+  margin: 12px 0;
+  color: #e8eaed;
+}
+
+.gcf-radio-row label { cursor: pointer; }
+
+.gcf-actions {
+  display: flex;
+  justify-content: flex-end;
+  gap: 10px;
+  margin-top: 16px;
+}
+
+.gcf-btn-cancel {
+  background: transparent;
+  color: #8ab4f8;
+  border: 1px solid #5f6368;
+  border-radius: 18px;
+  padding: 8px 18px;
+  font-size: 13px;
+  cursor: pointer;
+}
+
+.gcf-btn-send {
+  background: #8ab4f8;
+  color: #202124;
+  border: none;
+  border-radius: 18px;
+  padding: 8px 22px;
+  font-size: 13px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.gcf-btn-send:disabled { background: #5f6368; color: #bdc1c6; cursor: default; }
+
+.gcf-toast {
+  position: fixed;
+  left: 50%;
+  bottom: 28px;
+  transform: translateX(-50%);
+  background: #303134;
+  color: #e8eaed;
+  border: 1px solid #5f6368;
+  border-radius: 8px;
+  padding: 10px 18px;
+  font-size: 13px;
+  z-index: 2147483001;
+  box-shadow: 0 6px 24px rgba(0, 0, 0, 0.5);
+  font-family: "Segoe UI", "Hiragino Kaku Gothic ProN", Meiryo, sans-serif;
+  max-width: 80vw;
+}

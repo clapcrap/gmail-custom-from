@@ -1,0 +1,8 @@
+{
+  "appName": {
+    "message": "Custom Domain Sender for Gmail"
+  },
+  "appDescription": {
+    "message": "Send mail from your own domain address via your rental server's SMTP, right from the Gmail compose window."
+  }
+}

@@ -1,0 +1,11 @@
+# Extension signing key (private) - never commit
+extension-key.pem
+
+# Build outputs
+dist/
+helper/dist/
+*.exe
+*.zip
+
+# Generated icons (regenerate with: python3 make_icons.py)
+extension/icons/*.png

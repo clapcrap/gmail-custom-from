@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title data-i18n="options.title"></title>
+<link rel="stylesheet" href="options.css">
+</head>
+<body>
+<header>
+  <h1 data-i18n="app.name"></h1>
+  <div id="helper-status" class="status" data-i18n="common.helperChecking"></div>
+</header>
+
+<main>
+  <section class="profiles">
+    <div class="profiles-head">
+      <h2 data-i18n="options.profilesHeading"></h2>
+      <button id="btn-new" class="btn" data-i18n="options.newProfileButton"></button>
+    </div>
+    <ul id="profile-list"></ul>
+    <label class="check">
+      <input type="checkbox" id="close-draft-default">
+      <span data-i18n="options.closeDraftDefault"></span>
+    </label>
+    <label class="language-row"><span data-i18n="options.language"></span>
+      <select id="language-select">
+        <option value="auto" data-i18n="options.languageAuto"></option>
+        <option value="ja-JP" data-i18n="options.languageJa"></option>
+        <option value="en-US" data-i18n="options.languageEn"></option>
+      </select>
+    </label>
+  </section>
+
+  <section class="editor">
+    <h2 id="editor-title"></h2>
+    <form id="profile-form">
+      <label><span data-i18n="options.displayName"></span>
+        <input type="text" id="f-display-name" data-i18n-placeholder="options.displayNamePlaceholder">
+      </label>
+      <label><span data-i18n="options.fromAddress"></span>
+        <input type="text" id="f-from-address" placeholder="info@example.com" required>
+      </label>
+      <label><span data-i18n="options.smtpServer"></span>
+        <input type="text" id="f-smtp-host" placeholder="smtp.example.com" required>
+      </label>
+      <div class="row">
+        <label><span data-i18n="options.security"></span>
+          <select id="f-security">
+            <option value="ssl" data-i18n="options.securitySsl"></option>
+            <option value="starttls" data-i18n="options.securityStarttls"></option>
+          </select>
+        </label>
+        <label><span data-i18n="options.port"></span>
+          <input type="number" id="f-port" min="1" max="65535" value="465" required>
+        </label>
+      </div>
+      <label><span data-i18n="options.username"></span>
+        <input type="text" id="f-username" data-i18n-placeholder="options.usernamePlaceholder" required>
+      </label>
+      <label><span data-i18n="options.password"></span>
+        <input type="password" id="f-password" autocomplete="new-password"
+               data-i18n-placeholder="options.passwordPlaceholder">
+        <span class="hint" id="password-hint"></span>
+      </label>
+      <label class="check">
+        <input type="checkbox" id="f-default">
+        <span data-i18n="options.defaultProfile"></span>
+      </label>
+
+      <div class="actions">
+        <button type="submit" class="btn primary" id="btn-save" data-i18n="options.save"></button>
+        <button type="button" class="btn" id="btn-test-connection" data-i18n="options.testConnection"></button>
+        <button type="button" class="btn danger" id="btn-delete" data-i18n="options.delete"></button>
+      </div>
+    </form>
+
+    <div class="test-send">
+      <h3 data-i18n="options.testSendHeading"></h3>
+      <div class="row">
+        <input type="text" id="test-to" data-i18n-placeholder="options.testToPlaceholder">
+        <button type="button" class="btn" id="btn-test-send" data-i18n="options.testSendButton"></button>
+      </div>
+      <p class="hint" data-i18n="options.testSendHint"></p>
+    </div>
+
+    <div id="result" class="result" hidden></div>
+  </section>
+</main>
+
+<script src="i18n.js"></script>
+<script src="options.js"></script>
+</body>
+</html>

@@ -1,0 +1,60 @@
+{
+    "action": {
+        "default_icon": {
+            "128": "icons/icon128.png",
+            "16": "icons/icon16.png",
+            "32": "icons/icon32.png",
+            "48": "icons/icon48.png"
+        },
+        "default_popup": "popup.html",
+        "default_title": "__MSG_appName__"
+    },
+    "background": {
+        "service_worker": "background.js"
+    },
+    "content_scripts": [
+        {
+            "css": [
+                "content.css"
+            ],
+            "js": [
+                "i18n.js",
+                "content.js"
+            ],
+            "matches": [
+                "https://mail.google.com/*"
+            ],
+            "run_at": "document_idle"
+        }
+    ],
+    "description": "__MSG_appDescription__",
+    "host_permissions": [
+        "https://mail.google.com/*"
+    ],
+    "icons": {
+        "128": "icons/icon128.png",
+        "16": "icons/icon16.png",
+        "32": "icons/icon32.png",
+        "48": "icons/icon48.png"
+    },
+    "key": "MIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEAopjmvl6rsXRgQh1ZfcLMoAlzHWHFj8+je/AHcxG7WRwBUeEwh3eMQhRwQNvrjh/ZS9DIkYLw/q3h0xRiXjRlxHBUkLKzO+IKoNQrNASJXoeldsgud2ECnLEvZRYduQlxjwHk72w+S/Ao2FHqsS+X46oBrab7aYR59IdBIYVkIfCjzAQBupJlesNjAPuazpUU45PjGS44wCVIV0Ja5c+hXuHuMICODuBSNAH56Q/QkZzu8U9JKPkIdBd3gXzWjwus67q9zD//hWYS3Mh8ygk7Q++PgAotojSTEvsdShU5Qoioq4eeCT6r/wyRzafKUdCat6fJZqm+Kx8ics8qUfDyYwIDAQAB",
+    "manifest_version": 3,
+    "name": "__MSG_appName__",
+    "options_page": "options.html",
+    "permissions": [
+        "storage",
+        "nativeMessaging"
+    ],
+    "version": "0.2.0",
+    "default_locale": "en",
+    "web_accessible_resources": [
+        {
+            "resources": [
+                "lang/*.lang"
+            ],
+            "matches": [
+                "https://mail.google.com/*"
+            ]
+        }
+    ]
+}
