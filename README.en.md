@@ -92,6 +92,12 @@ Mail is sent through your rental server's SMTP and does not appear in Gmail's Se
 
 Note: the extension name and description in the manifest cannot read .lang files due to Chrome's design, so those two strings use Chrome's standard `_locales/ja` and `_locales/en` instead.
 
+## Notes
+
+- The helper program (exe) is not code-signed, so Windows SmartScreen may show a warning when you run it after downloading
+- The extension is distributed outside the Chrome Web Store. It must be loaded in Developer mode, and Chrome may show a notice about installing from outside the store
+- The manifest contains a public key, so the extension ID is the same for everyone who installs it (this does not affect each user's own environment)
+
 ## Security
 
 - **Passwords are stored in Windows Credential Manager** (target name `GmailCustomFrom/<profileId>`), never in extension storage
