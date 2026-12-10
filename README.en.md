@@ -160,6 +160,7 @@ Note: the extension name and description in the manifest cannot read .lang files
 
 ## Development notes
 
+- If you use the source directly, first run `python3 make_icons.py` to generate the icons (icon PNGs are not included in the repository; it uses only the standard library)
 - Sources: the extension is in `extension/`, the helper is Go (standard library only) in `helper/`, and the master language files are in `lang/`
 - Build: `./build.sh` (syncs .lang files, checks key parity, runs unit tests, cross-compiles, and creates the ZIP)
 - Rebuilding the helper manually: in `helper/`, run `GOOS=windows GOARCH=amd64 go build -o gmail-custom-from-helper.exe .` (ja-JP/en-US .lang files are embedded in the exe; a `lang/` folder next to the exe takes precedence)

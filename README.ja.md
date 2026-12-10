@@ -160,6 +160,7 @@ ZIPを任意のフォルダ（例: `C:\Tools\gmail-custom-from`）に展開し�
 
 ## 開発メモ
 
+- ソースから使う場合は、先に `python3 make_icons.py` を実行してアイコンを生成してください（アイコンPNGはリポジトリに含まれていません。標準ライブラリのみで動きます）
 - ソース: 拡張機能は `extension/`、補助プログラムは Go（標準ライブラリのみ）で `helper/`、言語ファイルの正本は `lang/` にあります
 - ビルド: `./build.sh`（langファイルの同期・キー一致チェック・単体テスト・クロスコンパイル・ZIP作成まで行います）
 - 補助プログラムの再ビルド: `helper/` で `GOOS=windows GOARCH=amd64 go build -o gmail-custom-from-helper.exe .`（ja-JP/en-USのlangファイルはexeに埋め込まれ、exe横の `lang/` があればそちらが優先されます）
