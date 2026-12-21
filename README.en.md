@@ -2,7 +2,7 @@
 
 A personal Chrome extension that sends mail from the Gmail compose window using **your own domain address as the From address**, via your rental server's SMTP.
 
-Gmail's built-in "Add another email address (Send as)" feature is scheduled to end in January 2027 for third-party addresses. This extension does not use Gmail's sending at all — it sends directly through your rental server's SMTP server — so it is not affected by that change.
+Gmail's built-in "Add another email address (Send as)" remains supported for third-party addresses and custom domains, including external SMTP servers (Google Help, updated Dec 16, 2026). This extension is not a replacement for Send as: it sends directly through your rental server's SMTP without using Gmail's sending at all, supports multiple sender profiles, and stores passwords in Windows Credential Manager. If Send as covers your needs, it is fine to keep using it.
 
 The UI is available in Japanese and English (via .lang files, see below).
 
